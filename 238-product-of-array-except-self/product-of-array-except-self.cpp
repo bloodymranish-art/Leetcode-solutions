@@ -34,3 +34,10 @@ public:
         return ans;
     }
 };
+// for(int i=1;i<nums.size();i++){
+//     pre[i]=nums[i]*pre[i-1];
+//     suf[i]=nums[i]*suf[i+1];
+//     if(i==1) ans[i]=pre[1];
+//     if(i=n-1) ans[i]=pre[n-1];
+//     else ans[i]=pre[i-1]*suf[i+1]
+// }
